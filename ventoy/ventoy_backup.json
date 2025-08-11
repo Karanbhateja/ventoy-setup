@@ -1,0 +1,15 @@
+{
+  "theme": {
+    "file": "/ventoy/theme/fallout-grub-theme-master/theme.txt",
+    "gfxmode": "1920x1080",
+    "display_mode": "GUI",
+    "ventoy_left": "5%",
+    "ventoy_top": "95%",
+    "ventoy_color": "#0000ff",
+    "fonts": [ "/ventoy/theme/fallout-grub-theme-master/fixedsys-regular-32.pf2" ]
+  },
+  "control": [
+    { "VTOY_DEFAULT_MENU_MODE": "1" }
+  ]
+}
+
